@@ -12,31 +12,31 @@ An interactive **Power BI** HR & Payroll analytics portal designed to turn workf
 
 A central navigation hub introducing the **KAYANEX HR Analytics Portal** (_Workforce & Payroll Cost Intelligence_) with direct entry points into the four analytical modules.
 
-![Landing Page](Screenshots/Home_Landing_Page.png)
+![Landing Page](images/Home_Landing_Page.png)
 
 ### 2. Executive Overview (`Overview`)
 
 High-level executive view tracking **Total Employees (939)**, **Active Employees (770)**, **Avg Cost Per Employee (88.88K)**, **Turnover Rate (18%)**, and **Total Grants (5.99M)**, alongside monthly **Basic vs. Net** salary trends, **Cost by Department**, **Employees by Status** (82% Existing vs. 18% Leavers), and **Cost by Location**.
 
-![Executive Overview](Screenshots/Executive_Overview.jpg)
+![Executive Overview](images/Executive_Overview.jpg)
 
 ### 3. Monthly Payroll (`Payroll`)
 
 Focused compensation analysis covering **Total Basic Salary (61.74M)**, **Total Net Salary (55.49M)**, **Total Bonus Amount (5.75M)**, **Total Social Cost (6.57M)**, and **Bonus to Basic (9.32%)**, paired with monthly Basic vs. Net comparisons, payroll cost component trends, cost breakdown donut visuals, and monthly payroll summary tables.
 
-![Monthly Payroll](Screenshots/Payroll_Compensation.jpg)
+![Monthly Payroll](images/Payroll_Compensation.jpg)
 
 ### 4. Workforce & Grants (`Workforce`)
 
 Deep dive into headcount and cost distribution across **212 Titles** and **5.99M** in grants, featuring hiring/cost trends over time, top job titles by cost, **Location & Department Breakdown**, and an **Employee Cost & Grants Directory**.
 
-![Workforce & Grants](Screenshots/Workforce_Headcount.jpg)
+![Workforce & Grants](images/Workforce_Headcount.jpg)
 
 ### 5. Turnover Analysis (`Turnover`)
 
 Retention and exit intelligence tracking **Leavers Count (169)**, **Retention Rate (82%)**, and **Leavers Cost Impact (6.91M)**, broken down by **Leavers by Reason**, **Monthly Departures Trend**, **Turnover Rate by Department**, and a **Leavers Detail Log**.
 
-![Turnover Analysis](Screenshots/Turnover_Retention.jpg)
+![Turnover Analysis](images/Turnover_Retention.jpg)
 
 ---
 
